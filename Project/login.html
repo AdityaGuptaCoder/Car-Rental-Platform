@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DriveEasy Rentals</h1>
+
+        <form id="bookingForm">
+            <label>Name:</label>
+            <input type="text" id="customerName" required>
+
+            <label>Car Class:</label>
+            <select id="carType" required>
+                <option value="50">Sedan - $50/day</option>
+                <option value="80">SUV - $80/day</option>
+                <option value="120">Luxury - $120/day</option>
+            </select>
+
+            <label>Pick-up Date:</label>
+            <input type="date" id="pickupDate" required>
+
+            <label>Return Date:</label>
+            <input type="date" id="returnDate" required>
+
+            <label>
+                <input type="checkbox" id="insurance"> Add Insurance ($15/day)
+            </label>
+
+            <button type="submit">Book</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
